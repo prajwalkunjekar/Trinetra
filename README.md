@@ -1,10 +1,10 @@
 <div align="center">
 
-# 👁️ TRINETRA INSIGHTS
+# 👁️ TRINETRA
 
 ### Cybersecurity Risk Assessment Platform
 
-![Trinetra Insights](assets/Trinetra-Insights.jpg)
+![Trinetra](assets/Trinetra.jpg)
 
 ```text
 $ ./trinetra --assess --score --report
@@ -29,7 +29,7 @@ Most organizations do not fall to zero-days. They fall to the risks they never m
 
 Security posture scattered across documents is not a posture. It is a guess.
 
-**Trinetra Insights** turns that guess into a number: structured assessment in, dynamic risk score and maturity level out, every finding tracked in one register until it is closed.
+**Trinetra** turns that guess into a number: structured assessment in, dynamic risk score and maturity level out, every finding tracked in one register until it is closed.
 
 ## > capabilities
 
@@ -74,13 +74,25 @@ The platform is live. No setup, no install — open it and run an assessment:
 
 ```text
 $ open https://trinetra-grc.lovable.app/
-[+] Trinetra Insights : ONLINE
+[+] Trinetra : ONLINE
 ```
 
 ## > scope
 
-Defensive by design. Trinetra Insights is a governance, risk, and compliance tool — it measures and manages security posture. It does not attack, exploit, or scan third-party systems.
+Defensive by design. Trinetra is a governance, risk, and compliance tool — it measures and manages security posture. It does not attack, exploit, or scan third-party systems.
 
 ```text
 > three eyes. zero blind spots.
 ```
+
+## > screenshots
+
+![Landing](assets/screenshots/01-landing.png)
+![Dashboard](assets/screenshots/02-dashboard.png)
+![Assessment](assets/screenshots/03-assessment.png)
+![Risk Heatmap](assets/screenshots/04-risk-heatmap.png)
+![Report](assets/screenshots/05-report.png)
+
+## > docs
+
+Project file PDF: [docs/Trinetra-Project-File.pdf](docs/Trinetra-Project-File.pdf)
